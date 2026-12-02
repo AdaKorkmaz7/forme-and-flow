@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Balanced Daily Meal Plans</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        h2 {
+    font-size: 1.5rem;
+    margin: 40px 0 14px;
+    padding-left: 14px;
+    border-left: 6px solid currentColor;
+}
+
+h2:nth-of-type(1) { color: #1f7a5c; }
+
+.table-wrap {
+    overflow-x: auto;
+    margin-bottom: 24px;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+
+.table-wrap:nth-of-type(1) { --accent: #1f7a5c; --soft: #e8f4ee; }
+
+table {
+    width: 100%;
+    min-width: 640px;
+    border-collapse: collapse;
+    background: #ffffff;
+    box-shadow: none;
+    border-radius: 0;
+}
+
+th {
+    background: var(--accent);
+    color: #ffffff;
+    text-align: left;
+    padding: 14px 16px;
+    font-size: 0.95rem;
+    letter-spacing: 0.03em;
+}
+
+td {
+    padding: 14px 16px;
+    border-bottom: 1px solid #e6ece9;
+    vertical-align: top;
+    line-height: 1.6;
+}
+
+tbody tr:nth-child(even) {
+    background: var(--soft);
+}
+
+tbody tr:hover {
+    background: #fff6d6;
+}
+
+td:first-child {
+    font-weight: 700;
+    color: var(--accent);
+    min-width: 170px;
+}
+
+.meal-plan td:nth-child(2),
+.meal-plan td:nth-child(3),
+.meal-plan td:nth-child(4) {
+    white-space: normal;
+    font-weight: 400;
+    color: #33423d;
+}
+
+.meal-plan td:first-child {
+    min-width: 110px;
+}
+main h2.theme-blue {
+color:#2f6fb0
+}
+
+div.table-wrap.theme-green {
+    --accent: #2f6fb0;
+    --soft: #e8f4ee;
+}
+
+.meal-details td:nth-child(3) {
+    white-space: normal;
+    font-weight: 400;
+    color: #33423d;
+    min-width: 260px;
+}
+
+.meal-details td:nth-child(3) strong {
+    color: var(--accent);
+}
+
+
+.meal-details td:nth-child(2),
+.meal-details td:nth-child(4),
+.meal-details td:nth-child(5) {
+    white-space: nowrap;
+    font-weight: 700;
+    color: #2f6fb0;
+}
+
+.meal-details td:nth-child(2) {
+    color: var(--accent);
+}
+
+.nutrition-strip {
+    display: flex;
+    flex-wrap: wrap;
+    background: #1f7a5c;
+    color: #ffffff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+    margin-bottom: 24px;
+}
+
+.nutrition-strip div {
+    flex: 1 1 160px;
+    padding: 16px 20px;
+    text-align: center;
+    border-right: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.nutrition-strip div:last-child {
+    border-right: none;
+}
+
+.nutrition-strip span {
+    display: block;
+    font-size: 0.85rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.nutrition-strip strong {
+    font-size: 1.5rem;
+}
+    </style>
+</head>
+<body>
+    <main>
+        <h1>Balanced Daily Meal Plans</h1>
+
+        <h2>Weekly Meal Plan</h2>
+        <div class="table-wrap">
+            <table class="meal-plan">
+                <thead>
+                    <tr>
+                        <th>Day</th>
+                        <th>Breakfast</th>
+                        <th>Lunch</th>
+                        <th>Dinner</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Monday</td>
+                        <td>Greek yogurt with berries &amp; chia seeds</td>
+                        <td>Grilled chicken &amp; quinoa salad bowl</td>
+                        <td>Baked salmon, sweet potato &amp; broccoli</td>
+                    </tr>
+                    <tr>
+                        <td>Tuesday</td>
+                        <td>Eggs &amp; avocado on whole-grain toast</td>
+                        <td>Red lentil soup &amp; mixed green salad</td>
+                        <td>Turkey meatballs with whole-wheat pasta</td>
+                    </tr>
+                    <tr>
+                        <td>Wednesday</td>
+                        <td>Oatmeal with banana &amp; almond butter</td>
+                        <td>Whole-grain tuna &amp; greens wrap</td>
+                        <td>Chicken &amp; mixed vegetable stir-fry</td>
+                    </tr>
+                    <tr>
+                        <td>Thursday</td>
+                        <td>Spinach &amp; feta omelet with toast</td>
+                        <td>Chickpea, cucumber &amp; quinoa salad</td>
+                        <td>Baked white fish &amp; roasted asparagus</td>
+                    </tr>
+                    <tr>
+                        <td>Friday</td>
+                        <td>Overnight oats with walnuts &amp; apple</td>
+                        <td>Grilled chicken &amp; roasted veggie plate</td>
+                        <td>Tofu &amp; broccoli stir-fry with brown rice</td>
+                    </tr>
+                    <tr>
+                        <td>Saturday</td>
+                        <td>Cottage cheese with sliced peaches &amp; nuts</td>
+                        <td>Turkey, hummus &amp; avocado sandwich</td>
+                        <td>Chickpea &amp; spinach curry with brown rice</td>
+                    </tr>
+                    <tr>
+                        <td>Sunday</td>
+                        <td>Scrambled eggs with sautéed mushrooms</td>
+                        <td>Salmon &amp; avocado green salad</td>
+                        <td>Roast chicken with root vegetables</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+                <h2 class="theme-green">Details</h2>
+                <div class="table-wrap theme-green">
+    <table class="meal-details">
+        <p>This sample schedule provides steady blood sugar control, roughly 115g protein, and 30g+ of dietary fiber.</p>
+        <div class="table-wrap">
+            <table class="meal-details">
+                <thead>
+                    <tr>
+                        <th>Meal</th>
+                        <th>Time</th>
+                        <th>Dish &amp; Ingredients</th>
+                        <th>Calories</th>
+                        <th>Protein</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Breakfast</td>
+                        <td>8:00 AM</td>
+                        <td><strong>Savory Egg &amp; Avocado Toast</strong><br>Two scrambled or poached eggs on 1–2 slices of whole-grain toast with ¼ mashed avocado, sliced tomatoes, and a side of fresh berries.</td>
+                        <td>~450 kcal</td>
+                        <td>22g</td>
+                    </tr>
+                    <tr>
+                        <td>Morning Snack</td>
+                        <td>11:00 AM</td>
+                        <td><strong>Greek Yogurt Bowl</strong><br>1 cup plain Greek yogurt topped with 1 tablespoon of chia seeds and a small handful of walnuts.</td>
+                        <td>~250 kcal</td>
+                        <td>20g</td>
+                    </tr>
+                    <tr>
+                        <td>Lunch</td>
+                        <td>1:30 PM</td>
+                        <td><strong>Mediterranean Chicken &amp; Quinoa Bowl</strong><br>120g grilled chicken breast served over ½ cup cooked quinoa with mixed greens, cucumbers, bell peppers, olives, and 1 tablespoon extra-virgin olive oil dressing.</td>
+                        <td>~550 kcal</td>
+                        <td>35g</td>
+                    </tr>
+                    <tr>
+                        <td>Afternoon Snack</td>
+                        <td>4:30 PM</td>
+                        <td><strong>Hummus &amp; Veggie Sticks</strong><br>⅓ cup hummus paired with sliced carrots, cucumber rounds, and a medium apple.</td>
+                        <td>~200 kcal</td>
+                        <td>6g</td>
+                    </tr>
+                    <tr>
+                        <td>Dinner</td>
+                        <td>7:30 PM</td>
+                        <td><strong>Baked Salmon &amp; Roasted Vegetables</strong><br>140g baked salmon fillet with 1 medium roasted sweet potato and a generous serving of steamed broccoli drizzled with lemon and olive oil.</td>
+                        <td>~550 kcal</td>
+                        <td>32g</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="nutrition-strip">
+            <div><span>Total Calories</span><strong>~2000 kcal</strong></div>
+            <div><span>Total Protein</span><strong>115g</strong></div>
+            <div><span>Dietary Fiber</span><strong>30g+</strong></div>
+        </div>
+        <p><a href="services.html">← Go back to services.</a></p>
+    </main>
+</body>
+</html>

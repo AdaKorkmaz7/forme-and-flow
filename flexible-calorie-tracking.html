@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+         <meta name="viewport" content="width=device-width, initial-scale=1">
+         <title>Flexible Calorie Tracking</title>
+         <link rel="stylesheet" href="style.css">
+         <style>
+             h2 {
+    font-size: 1.5rem;
+    margin: 40px 0 14px;
+    padding-left: 14px;
+    border-left: 6px solid currentColor;
+}
+
+h2:nth-of-type(1) { color: #1f7a5c; }
+h2:nth-of-type(2) { color: #590b75; }
+h2:nth-of-type(3) { color: #2f6fb0; }
+
+.table-wrap {
+    overflow-x: auto;
+    margin-bottom: 24px;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+
+.table-wrap:nth-of-type(1) { --accent: #1f7a5c; --soft: #e8f4ee; }
+.table-wrap:nth-of-type(2) { --accent: #590b75; --soft: #f3e6fa; }
+.table-wrap:nth-of-type(3) { --accent: #2f6fb0; --soft: #e9f1fa; }
+
+table {
+    width: 100%;
+    min-width: 640px;
+    border-collapse: collapse;
+    background: #ffffff;
+    box-shadow: none;
+    border-radius: 0;
+}
+
+th {
+    background: var(--accent);
+    color: #ffffff;
+    text-align: left;
+    padding: 14px 16px;
+    font-size: 0.95rem;
+    letter-spacing: 0.03em;
+}
+
+td {
+    padding: 14px 16px;
+    border-bottom: 1px solid #e6ece9;
+    vertical-align: top;
+    line-height: 1.6;
+}
+
+tbody tr:nth-child(even) {
+    background: var(--soft);
+}
+
+tbody tr:hover {
+    background: #fff6d6;
+}
+
+/* 1. sütun: hareket adı */
+td:first-child {
+    font-weight: 700;
+    color: var(--accent);
+    min-width: 170px;
+}
+
+td:nth-child(2) {
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+td:nth-child(3) {
+    white-space: nowrap;
+    color: rgb(23, 9, 70);
+}
+
+td:nth-child(4) {
+    color: #33423d;
+}
+
+h2:nth-of-type(4) {
+    color: #ac3a71;
+}
+
+.table-wrap:nth-of-type(4) {
+    --accent: #ac3a71;
+    --soft: #f9e6f6;
+}
+
+.habits td:nth-child(2) {
+    white-space: normal;
+    font-weight: 400;
+    color: #474656;
+}
+         </style>
+    </head>
+    <body>
+        <body>
+    <main>
+        <h1>Flexible Calorie Tracking</h1>
+
+        <h2>Daily Structure &amp; The 80/20 Rule</h2>
+        <div class="table-wrap">
+            <table class="three-col">
+                <thead>
+                    <tr>
+                        <th>Principle</th>
+                        <th>Target</th>
+                        <th>Details</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Calorie &amp; protein budget</td>
+                        <td>1.6–2.0g protein / kg</td>
+                        <td>Hit your daily calorie ceiling and minimum protein goal (typically 1.6–2.0g per kg of body weight) first, then fill the remaining calories flexibly with carbohydrates and fats based on personal preference.</td>
+                    </tr>
+                    <tr>
+                        <td>80% Whole-Food Foundation</td>
+                        <td>80% whole foods</td>
+                        <td>Dedicate ~80% of daily calories to lean meats, eggs, dairy, legumes, whole grains, fruits, and vegetables for micronutrients, fiber (25–35g daily), and fullness.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h2>7-Day Flexible Calorie Rotation (80% Base + 20% Flex)</h2>
+        <div class="table-wrap">
+            <table class="meal-plan">
+                <thead>
+                    <tr>
+                        <th>Day</th>
+                        <th>Nutrient-Dense Meals (80%)</th>
+                        <th>Built-In Flexible Allowance (20%)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Monday</td>
+                        <td>Egg toast; chicken burrito wrap; steak &amp; potatoes</td>
+                        <td>½ cup vanilla ice cream with dark chocolate</td>
+                    </tr>
+                    <tr>
+                        <td>Tuesday</td>
+                        <td>Greek yogurt &amp; oats; tuna salad sandwich; salmon &amp; rice</td>
+                        <td>2 squares of milk chocolate &amp; a latte</td>
+                    </tr>
+                    <tr>
+                        <td>Wednesday</td>
+                        <td>Protein smoothie; turkey &amp; avocado bowl; chicken stir-fry</td>
+                        <td>1 small bakery cookie or brownie square</td>
+                    </tr>
+                    <tr>
+                        <td>Thursday</td>
+                        <td>Cottage cheese &amp; fruit; lentil soup &amp; chicken; shrimp pasta</td>
+                        <td>1 glass of wine or sparkling mocktail + parmesan</td>
+                    </tr>
+                    <tr>
+                        <td>Friday</td>
+                        <td>Scrambled eggs &amp; rye toast; grilled chicken Caesar salad</td>
+                        <td>2 slices of thin-crust pizza for dinner</td>
+                    </tr>
+                    <tr>
+                        <td>Saturday</td>
+                        <td>Protein pancakes; light vegetable &amp; tofu soup; grilled fish</td>
+                        <td>Burger with a side of shared fries at dinner</td>
+                    </tr>
+                    <tr>
+                        <td>Sunday</td>
+                        <td>Omelet with feta &amp; veggies; chicken quinoa bowl; roast turkey</td>
+                        <td>1 slice of homemade cake or pastry</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h2>Sample 1-Day Flexible Calorie Plan (~2,000 kcal | ~140g Protein)</h2>
+        <p>This example demonstrates how a structured nutrient-dense base leaves room for a restaurant-style lunch or evening treat:</p>
+        <div class="table-wrap">
+            <table class="meal-details">
+                <thead>
+                    <tr>
+                        <th>Meal</th>
+                        <th>Time</th>
+                        <th>Dish &amp; Ingredients</th>
+                        <th>Calories</th>
+                        <th>Protein</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Breakfast</td>
+                        <td>8:00 AM</td>
+                        <td><strong>High-Volume Egg &amp; Toast Plate</strong><br>3 whole eggs scrambled with spinach and tomatoes, 2 slices whole-grain toast, and 1 medium orange.</td>
+                        <td>~460 kcal</td>
+                        <td>26g</td>
+                    </tr>
+                    <tr>
+                        <td>Lunch</td>
+                        <td>1:00 PM</td>
+                        <td><strong>Flexible Burrito Wrap (Home or Takeout)</strong><br>1 large flour tortilla filled with 140g grilled chicken breast, ½ cup black beans, ¼ cup shredded cheese, salsa, and lettuce.</td>
+                        <td>~580 kcal</td>
+                        <td>48g</td>
+                    </tr>
+                    <tr>
+                        <td>Afternoon Snack</td>
+                        <td>4:30 PM</td>
+                        <td><strong>Greek Yogurt &amp; Berries</strong><br>1 cup non-fat plain Greek yogurt sweetened with 1 teaspoon honey and ½ cup mixed berries.</td>
+                        <td>~190 kcal</td>
+                        <td>22g</td>
+                    </tr>
+                    <tr>
+                        <td>Dinner</td>
+                        <td>7:30 PM</td>
+                        <td><strong>Steak, Crispy Potatoes &amp; Greens</strong><br>140g sirloin steak, 180g air-fried baby potatoes, and roasted green beans cooked with 1 teaspoon olive oil.</td>
+                        <td>~520 kcal</td>
+                        <td>38g</td>
+                    </tr>
+                    <tr>
+                        <td>Evening Flexible Treat</td>
+                        <td>9:00 PM</td>
+                        <td><strong>Dark Chocolate &amp; Ice Cream</strong><br>1 scoop (½ cup) vanilla ice cream topped with 15g dark chocolate chips.</td>
+                        <td>~250 kcal</td>
+                        <td>4g</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h2>Practical Execution &amp; Tracking Habits</h2>
+        <div class="table-wrap">
+            <table class="habits">
+                <thead>
+                    <tr>
+                        <th>Habit</th>
+                        <th>What to Do</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Track calorie-dense foods accurately</td>
+                        <td>Weigh or measure cooking oils, nut butters, cheeses, dressings, and sweets (which carry high calories in small portions), while estimating low-calorie fibrous vegetables loosely.</td>
+                    </tr>
+                    <tr>
+                        <td>Pre-log your treat</td>
+                        <td>Enter your planned flexible food or restaurant meal into your tracking app in the morning, then build your protein-rich meals around the remaining calories.</td>
+                    </tr>
+                    <tr>
+                        <td>Weekly calorie averaging</td>
+                        <td>If you eat 300 kcal over your target at a Saturday dinner, reduce intake by 100 kcal per day over the next three days rather than skipping meals or over-restricting.</td>
+                    </tr>
+                    <tr>
+                        <td>Safety considerations</td>
+                        <td>Keep daily intake above safe metabolic minimums (at least 1,200 kcal for women and 1,500 kcal for men), and avoid strict calorie counting if you have a history of disordered eating.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <p><a href="services.html">← Go back to services.</a></p>
+    </main>
+    </body>
+    </html>
